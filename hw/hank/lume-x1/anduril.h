@@ -99,12 +99,17 @@
 #define SIMPLE_UI_CEIL   119    // about ~12W
 #define SIMPLE_UI_STEPS    5
 
-#define SIMPLE_UI_ACTIVE 0
-
 // don't blink mid-ramp
 #ifdef BLINK_AT_RAMP_MIDDLE
 #undef BLINK_AT_RAMP_MIDDLE
 #endif
+/*
+ *****************************
+ **     USER INTERFACE      **
+ ****************************
+*/
+
+#define SIMPLE_UI_ACTIVE 0
 
 // turn on autolock with time out
 #define USE_AUTOLOCK
